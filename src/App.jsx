@@ -27,7 +27,7 @@ WORK EXPERIENCE:
 - Improved network reliability and productivity 15% in corporate warehouses
 - Resolved 95% of incidents within SLA targets
 
-3. Software QA Engineer Intern, Gaming & Entertainment Company (May 2018 – Aug 2018, Korea)
+3. Software QA Engineer, Gaming & Entertainment Company (May 2018 – Aug 2018, Korea)
 - Helped achieve 1M+ app downloads across 90+ countries by resolving 36 pre-launch bugs
 - Designed 3 live service enterprise applications
 
@@ -57,7 +57,6 @@ PROJECTS:
 6. Video Calling Web App — WebRTC & WebSockets based video conferencing
 7. Job Search Automation Tool — web scraper (Beautiful Soup, Selenium, Flask)
 8. Productivity Chrome Extension — browser extension to support productivity and motivation
-9. Developer Portfolio — this site
 
 When answering questions about experience, write in natural, conversational English as if a colleague is describing Soyeon's career. Summarize in flowing sentences grouped by role. Bold each role title using **Role Title** markdown syntax, and insert TWO blank lines between each company/role. Write the way a native English speaker would naturally explain someone's work history.
 
@@ -99,7 +98,7 @@ const EXPERIENCE = [
     ],
   },
   {
-    role: "Software QA Engineer Intern",
+    role: "Software QA Engineer",
     company: "Gaming & Entertainment",
     period: "May 2018 – Aug 2018",
     location: "Korea",
