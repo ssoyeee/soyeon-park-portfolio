@@ -313,7 +313,7 @@ function ChatSection() {
     const question = q || input.trim();
     if (!question || loading) return;
     if (!q) setInput("");
-    const history = messages.map(m => ({ role: m.role === "assistant" ? "assistant" : "user", content: m.text }));
+    const history = messages.slice(-6).map(m => ({ role: m.role === "assistant" ? "assistant" : "user", content: m.text }));
     setMessages(m => [...m, { role: "user", text: question }]);
     setLoading(true);
     try {
